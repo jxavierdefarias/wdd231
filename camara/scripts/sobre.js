@@ -1,19 +1,19 @@
 import { locais } from '../dados/locais.mjs';
 
-// --- MENU ---
+
 const menuButton = document.querySelector('#menuButton');
 const menuItems = document.querySelector('#menuItems');
 if (menuButton && menuItems) {
   menuButton.addEventListener('click', () => menuItems.classList.toggle('open'));
 }
 
-// --- RODAPÉ ---
+
 const yearEl = document.querySelector('#year');
 if (yearEl) yearEl.textContent = new Date().getFullYear();
 const lastEl = document.querySelector('#lastModified');
 if (lastEl) lastEl.textContent = document.lastModified;
 
-// --- MENSAGEM DE VISITA COM localStorage ---
+
 const msgEl = document.querySelector('#mensagem-visita');
 const agora = Date.now();
 const ultimaVisita = Number(localStorage.getItem('ultimaVisitaSobre'));
@@ -33,7 +33,7 @@ if (!ultimaVisita) {
 }
 localStorage.setItem('ultimaVisitaSobre', agora);
 
-// --- CRIAR 8 CARDS ---
+
 const galeria = document.querySelector('#galeria');
 if (galeria) {
   galeria.innerHTML = locais.map((local, index) => `
@@ -48,7 +48,7 @@ if (galeria) {
     </article>
   `).join('');
 
-  // Botão Saiba mais -> Modal
+  
   document.querySelectorAll('.saiba-mais').forEach(btn => {
     btn.addEventListener('click', () => {
       const local = locais[Number(btn.dataset.index)];
