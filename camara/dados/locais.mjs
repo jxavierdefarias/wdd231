@@ -31,14 +31,14 @@ export const locais = [
     nome: "Theatro Municipal",
     endereco: "Praça Ramos de Azevedo, s/n - Centro, São Paulo - SP",
     descricao: "Teatro histórico de 1911, palco de óperas, balés e concertos no coração do centro.",
-    imagem: "imagens/theatro.webp",
+    imagem: "imagens/Theatro.webp",
     alt: "Theatro Municipal de São Paulo"
   },
   {
     nome: "Bairro da Liberdade",
     endereco: "Rua Galvão Bueno, s/n - Liberdade, São Paulo - SP",
     descricao: "Maior bairro japonês fora do Japão, com feiras, lojas orientais, restaurantes e lanternas vermelhas.",
-    imagem: "imagens/liberdade.webp",
+    imagem: "imagens/Liberdade.webp",
     alt: "Bairro da Liberdade em São Paulo"
   },
   {
