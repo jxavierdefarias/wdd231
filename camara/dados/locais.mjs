@@ -56,3 +56,4 @@ export const locais = [
     alt: "Catedral da Sé em São Paulo"
   }
 ];
+
