@@ -6,12 +6,12 @@
 }
 .demografia{background:#fff;padding:1rem;border-radius:10px;margin-bottom:1rem}
 .galeria{display:grid;gap:1rem}
-.card{background:#fff;padding:1rem;border-radius:10px;border:1px solid #ddd}
+
 
 .card img{width:100%;height:auto;border-radius:8px;transition:transform .3s, filter .3s, box-shadow .3s}
 .card address{font-style:normal;color:#555;font-size:.9rem;margin:.5rem 0}
 .card button{width:100%;padding:.6rem;background:#0B2C4A;color:#fff;border:none;border-radius:6px;cursor:pointer}
-dialog{border:none;border-radius:10px;max-width:500px;width:90%}
+
 
 
 
