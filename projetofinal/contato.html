@@ -4,17 +4,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AXFstore | Fabricante de Cabides com Preço de Fábrica</title>
+  <title>AXFstore | Peça seu Orçamento</title>
   <meta name="description"
-    content="AXFstore - Fabricante de cabides de madeira, veludo, plástico e metal. Atacado e varejo com preço de fábrica e personalização com logo.">
+    content="AXFstore - Peça orçamento de cabides de madeira, veludo, plástico e metal. Atacado com preço de fábrica.">
   <meta name="author" content="Jorge Farias">
-  <meta property="og:title" content="AXFstore - Fabricante de Cabides">
+  <meta property="og:title" content="AXFstore - Peça seu Orçamento">
   <meta property="og:description"
     content="Cabides de madeira, veludo, plástico e metal com preço de fábrica. Atacado e personalizados.">
-  <meta property="og:image" content="https://jxavierdefarias.github.io/wdd231/axfstore/imagens/hero-cabides.webp">
-  <meta property="og:url" content="https://jxavierdefarias.github.io/wdd231/axfstore/index.html">
+  <meta property="og:image" content="https://jxavierdefarias.github.io/wdd231/axfstore/imagens/magazinepr.webp">
+  <meta property="og:url" content="https://jxavierdefarias.github.io/wdd231/axfstore/contato.html">
   <meta property="og:type" content="website">
-  <link rel="icon" href="imagens/favicon.png">
+  <link rel="icon" href="imagens/favicon.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans&display=swap"
@@ -33,18 +33,18 @@
         <p>Fabricante de Cabides</p>
       </div>
     </div>
-    <button id="menuButton" aria-label="Abrir menu">☰</button>
+    <button id="menuButton" aria-label="Abrir menu" aria-expanded="false" aria-controls="menuItems">☰</button>
     <nav id="menuItems">
-      <a href="index.html" class="active">Início</a>
+      <a href="index.html">Início</a>
       <a href="catalogo.html">Catálogo</a>
-      <a href="contato.html">Orçamento</a>
-      <span id="cartCount">🛒 Carrinho: <strong>0</strong></span>
+      <a href="contato.html" class="active" aria-current="page">Orçamento</a>
     </nav>
+    <span id="cartCount">🛒 Carrinho: <strong>0</strong></span>
   </header>
 
 <main>
   <h1>Peça seu Orçamento</h1>
-  <form method="get" action="agradecimento.html">
+  <form id="form-orcamento" method="get" action="agradecimento.html">
     <label>Nome* <input type="text" name="nome" title="Seu nome" autocomplete="given-name" required></label>
     <label>E-mail* <input type="email" name="email" title="Seu e-mail" autocomplete="email" required></label>
     <label>Celular* <input type="tel" name="phone" title="Seu celular" autocomplete="tel" required></label>

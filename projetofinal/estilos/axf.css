@@ -16,30 +16,51 @@
 }
 
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial,Helvetica,sans-serif;background:var(--branco);color:var(--cinza-texto);line-height:1.5}
-img{max-width:100%;display:block}
+body{font-family:'Open Sans',Arial,Helvetica,sans-serif;background:var(--branco);color:var(--cinza-texto);line-height:1.5}
+h1,h2,h3,.logo-title{font-family:'Montserrat',Arial,Helvetica,sans-serif;color:var(--azul)}
+img{max-width:100%;display:block;height:auto}
 a{color:var(--azul)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--dourado);outline-offset:2px}
 
-header{background:var(--azul);color:var(--branco);padding:1rem;display:flex;justify-content:space-between;align-items:center}
-header h1{font-size:1.4rem}
+header{background:var(--azul);color:var(--branco);padding:1rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;position:relative}
+.logo{display:flex;align-items:center;gap:.7rem}
+.logo img{border-radius:50%;object-fit:cover}
+.logo-title{color:var(--branco);font-size:1.4rem;font-weight:700;line-height:1}
+.logo p:last-child{font-size:.85rem;opacity:.9}
 #menuButton{display:none;background:none;border:none;color:var(--branco);font-size:1.8rem;cursor:pointer}
 
-nav#menuItems{display:flex;gap:20px}
+nav#menuItems{display:flex;gap:20px;align-items:center}
 nav#menuItems a{color:var(--branco);text-decoration:none;font-weight:600}
-nav#menuItems a.active, nav#menuItems a:hover{color:var(--dourado)}
-#cartCount{background:var(--dourado);color:var(--preto);padding:.2rem .6rem;border-radius:20px;font-weight:700}
+nav#menuItems a.active, nav#menuItems a:hover{color:var(--dourado);text-decoration:underline}
+#cartCount{background:var(--dourado);color:var(--preto);padding:.2rem .6rem;border-radius:20px;font-weight:700;white-space:nowrap}
 
 main{max-width:1100px;margin:0 auto;padding:20px}
 main h2{margin-bottom:1rem}
 
+/* Hero - estava sem estilo */
+.hero{text-align:center;padding:1rem 0 2rem}
+.hero h1{font-size:2rem;margin-bottom:.8rem}
+.hero p{max-width:700px;margin:0 auto 1.2rem}
+.hero img{border-radius:10px;margin:1.5rem auto 0;width:100%;max-width:800px;aspect-ratio:2/1;object-fit:cover}
+.btn{display:inline-block;background:var(--azul);color:var(--branco);text-decoration:none;padding:.7rem 1.4rem;border-radius:6px;font-weight:700;margin:.3rem}
+.btn:hover{background:var(--azul-claro)}
+.btn-outline{background:transparent;color:var(--azul);border:2px solid var(--azul)}
+.btn-outline:hover{background:var(--azul);color:var(--branco)}
+
+/* Vantagens - estava sem estilo */
+.vantagens{margin-top:1rem}
+.vantagens ul{list-style:none;display:grid;gap:.7rem;max-width:700px;margin:0 auto;text-align:left}
+.vantagens li{background:var(--cinza-claro);padding:.8rem 1rem;border-radius:8px;border-left:4px solid var(--dourado)}
+
 .social a{font-size:1.8rem;margin:0 8px;text-decoration:none;color:var(--branco)}
 
 body.dark{background:var(--preto);color:var(--cinza-claro)}
+body.dark h1,body.dark h2,body.dark h3{color:var(--branco)}
 body.dark .card{background:var(--card-escuro);color:var(--cinza-claro)}
 
 /* Filtros */
 .filtros{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px}
-.filtro{padding:10px 20px;cursor:pointer;border:1px solid var(--cinza-borda);background:var(--branco);border-radius:20px}
+.filtro{padding:10px 20px;cursor:pointer;border:1px solid var(--cinza-borda);background:var(--branco);border-radius:20px;font-family:inherit}
 .filtro.active{background:var(--azul);color:var(--branco)}
 
 /* Lista de produtos */
@@ -47,25 +68,27 @@ body.dark .card{background:var(--card-escuro);color:var(--cinza-claro)}
 #totalProdutos{margin-bottom:1rem;font-weight:600}
 
 .card{border:1px solid var(--cinza-borda);border-radius:8px;padding:15px;text-align:center;background:var(--branco);box-shadow:0 2px 6px var(--sombra)}
-.card img{aspect-ratio:3/2;width:100%;height:200px;object-fit:cover;border-radius:8px;margin:0 auto}
+.card img{width:100%;height:200px;object-fit:cover;border-radius:8px;margin:0 auto}
 .card h3{margin:.8rem 0 .3rem}
 .card p{margin:.3rem 0}
-.card button{background:var(--azul);color:var(--branco);border:none;padding:.6rem 1rem;border-radius:6px;cursor:pointer;margin:.3rem}
+.card button{background:var(--azul);color:var(--branco);border:none;padding:.6rem 1rem;border-radius:6px;cursor:pointer;margin:.3rem;font-family:inherit}
 .card button.add-carrinho{background:var(--dourado);color:var(--preto);font-weight:700}
 
 /* Modal */
-dialog{border:none;border-radius:10px;padding:1.5rem;max-width:400px;margin:auto}
+dialog{border:none;border-radius:10px;padding:1.5rem;max-width:400px;width:90%;margin:auto;position:relative}
 dialog::backdrop{background:var(--fundo-modal)}
-dialog h3{margin-bottom:1rem}
-dialog img{border-radius:8px;margin-bottom:1rem}
+dialog h3{margin-bottom:1rem;padding-right:2rem}
+dialog img{border-radius:8px;margin-bottom:1rem;width:100%;height:auto}
 dialog ul{margin-left:1.2rem;line-height:1.6}
-.close-modal{margin-top:1rem;padding:.5rem 1rem;cursor:pointer;background:var(--azul);color:var(--branco);border:none;border-radius:6px}
+.close-modal{position:absolute;top:.7rem;right:.7rem;margin:0;padding:.3rem .7rem;cursor:pointer;background:var(--azul);color:var(--branco);border:none;border-radius:6px;font-size:1.1rem;line-height:1}
 
-footer{background:var(--azul);color:var(--branco);text-align:center;padding:20px;margin-top:2rem}
+footer{background:var(--azul);color:var(--branco);text-align:center;padding:20px;margin-top:2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 
 @media(max-width:700px){
   #menuButton{display:block}
-  #menuItems{display:none;flex-direction:column;position:absolute;top:75px;right:0;left:0;background:var(--azul);padding:15px}
+  #menuItems{display:none;flex-direction:column;position:absolute;top:100%;right:0;left:0;background:var(--azul);padding:15px;z-index:10}
   #menuItems.open{display:flex}
   #lista-produtos{grid-template-columns:1fr}
+  footer{flex-direction:column;text-align:center;justify-content:center}
+  .hero h1{font-size:1.6rem}
 }

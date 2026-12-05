@@ -12,12 +12,18 @@ const totalEl = document.querySelector('#totalProdutos');
 const cartEl = document.querySelector('#cartCount strong');
 
 function formatarPreco(valor) {
-  return Number(valor).toFixed(2).replace('.', ',');
+  const num = Number(valor);
+  if (Number.isNaN(num)) return '0,00';
+  return num.toFixed(2).replace('.', ',');
 }
 
 function atualizarCarrinho() {
   if (cartEl) cartEl.textContent = carrinho.length;
-  localStorage.setItem('axf-carrinho', JSON.stringify(carrinho));
+  try {
+    localStorage.setItem('axf-carrinho', JSON.stringify(carrinho));
+  } catch (e) {
+    console.warn('Não foi possível salvar o carrinho', e);
+  }
 }
 
 function renderizar(lista) {
@@ -29,8 +35,8 @@ function renderizar(lista) {
       <p><strong>R$ ${formatarPreco(p.preco)}</strong></p>
       <p>Categoria: ${p.categoria}</p>
       <p>Material: ${p.material}</p>
-      <button class="ver-detalhes" data-id="${p.id}">Ver Detalhes</button>
-      <button class="add-carrinho" data-id="${p.id}">Adicionar</button>
+      <button type="button" class="ver-detalhes" data-id="${p.id}">Ver Detalhes</button>
+      <button type="button" class="add-carrinho" data-id="${p.id}">Adicionar</button>
     </article>
   `).join('');
 
@@ -42,10 +48,11 @@ function renderizar(lista) {
   document.querySelectorAll('.add-carrinho').forEach(btn => {
     btn.addEventListener('click', () => {
       const prod = produtos.find(x => x.id === Number(btn.dataset.id));
-      if (!prod) return; // <-- não deixa dar push em undefined
+      if (!prod) return;
       carrinho.push(prod);
       atualizarCarrinho();
-      alert(`${prod.nome} adicionado ao carrinho!`);
+      btn.textContent = 'Adicionado ✓';
+      setTimeout(() => { btn.textContent = 'Adicionar'; }, 1200);
     });
   });
 }
@@ -68,6 +75,7 @@ function abrirModal(id) {
 }
 
 async function carregarProdutos() {
+  if (!listaEl) return;
   try {
     const res = await fetch('dados/produtos.json');
     if (!res.ok) throw new Error('Erro ao carregar produtos');
@@ -83,7 +91,11 @@ async function carregarProdutos() {
 const menuButton = document.querySelector('#menuButton');
 const menuItems = document.querySelector('#menuItems');
 if (menuButton && menuItems) {
-  menuButton.addEventListener('click', () => menuItems.classList.toggle('open'));
+  menuButton.addEventListener('click', () => {
+    const aberto = menuItems.classList.toggle('open');
+    menuButton.setAttribute('aria-expanded', String(aberto));
+    menuButton.setAttribute('aria-label', aberto ? 'Fechar menu' : 'Abrir menu');
+  });
 }
 
 // Filtros - filter
@@ -92,15 +104,23 @@ document.querySelectorAll('.filtro').forEach(btn => {
     document.querySelectorAll('.filtro').forEach(b => b.classList.remove('active'));
     btn.classList.add('active');
     const cat = btn.dataset.filtro;
-    const filtrados = cat === 'Todos' ? produtos : produtos.filter(p => p.categoria === cat);
+    const filtrados = !cat || cat.toLowerCase() === 'todos' ? produtos : produtos.filter(p => p.categoria === cat);
     renderizar(filtrados);
   });
 });
 
 // Fechar modal - pega o botão DENTRO do modal certo
-document.querySelector('#modal-produto .close-modal')?.addEventListener('click', () => {
-  document.querySelector('#modal-produto').close();
-});
+const modalEl = document.querySelector('#modal-produto');
+const closeBtn = document.querySelector('#modal-produto .close-modal');
+if (closeBtn && modalEl) {
+  closeBtn.addEventListener('click', () => modalEl.close());
+}
+// Fecha o modal clicando fora dele
+if (modalEl) {
+  modalEl.addEventListener('click', (e) => {
+    if (e.target === modalEl) modalEl.close();
+  });
+}
 
 // Rodapé
 const yearEl = document.querySelector('#year');
