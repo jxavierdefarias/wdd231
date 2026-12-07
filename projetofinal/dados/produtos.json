@@ -1,7 +1,7 @@
 [
   {"id":1,"nome":"Cabide de Madeira Premium","categoria":"Madeira","preco":12.90,"material":"Madeira de pinus","imagem":"imagens/cabide-madeira.webp","descricao":"Ideal para ternos e casacos, não deforma."},
   {"id":2,"nome":"Cabide de Veludo","categoria":"Veludo","preco":4.90,"material":"Veludo","imagem":"imagens/veludo.webp","descricao":"Não deixa a roupa escorregar, fino e resistente."},
-  {"id":3,"nome":"Cabide de Plástico Magazine","categoria":"Plástico","preco":1.90,"material":"Plástico PP Preto","imagem":"imagens/magazinepr.webp","descricao":"Leve e barato para atacado e magazines."},
+  {"id":3,"nome":"Cabide de  Magazine","categoria":"Plástico","preco":1.90,"material":"Plástico PP Preto","imagem":"imagens/magazinepr.webp","descricao":"Leve e barato para atacado e magazines."},
   {"id":4,"nome":"Cabide de Metal Cromado","categoria":"Metal","preco":3.50,"material":"Metal cromado","imagem":"imagens/metalcromado.webp","descricao":"Fino, forte e elegante para lojas."},
   {"id":5,"nome":"Cabide Infantil Colorido","categoria":"Infantil","preco":2.50,"material":"Plástico","imagem":"imagens/infantilrosa.webp","descricao":"Tamanho ideal para roupas de criança."},
   {"id":6,"nome":"Cabide para Calça com Presilha","categoria":"Veludo","preco":5.90,"material":"Veludo","imagem":"imagens/veludo.webp","descricao":"Presilha emborrachada, não marca a calça."},
@@ -19,5 +19,5 @@
   {"id":18,"nome":"Cabide Terno Standard","categoria":"Terno","preco":5.95,"material":"Plástico","imagem":"imagens/cabideternostandard.webp","descricao":"Cabide Terno padrão próprio para alfaiatarias, podendo ser personalizado com logo do cliente."},
   {"id":19,"nome":"Cabide Terno com Gancho Cromado","categoria":"Terno","preco":8.50,"material":"Plástico","imagem":"imagens/cabide luxo.webp","descricao":"Cabide Terno com gancho metálico cromado, utilizado em lojas de alto padrão."},
   {"id":20,"nome":"Cabide Silhueta Collant Preto","categoria":"Plástico","preco":6.50,"material":"Plástico","imagem":"imagens/silhuetapta.webp","descricao":"Ideal para moda Praia e Lingerie."},
-  {"id":21,"nome":"Cabide de Plástico Infantil acrílico","categoria":"Infantil","preco":1.10,"material":"Plástico Ps cristal","imagem":"imagens/infantiltr.webp","descricao":"Leve e barato para atacado e magazines."}
+  {"id":21,"nome":"Cabide de Infantil acrílico","categoria":"Infantil","preco":1.10,"material":"Plástico Ps cristal","imagem":"imagens/infantiltr.webp","descricao":"Leve e barato para atacado e magazines."}
 ]
