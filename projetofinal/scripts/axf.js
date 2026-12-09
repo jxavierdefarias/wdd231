@@ -1,4 +1,4 @@
-// AXFstore - JS em Módulo ES
+// AXFstore 
 let produtos = [];
 let carrinho = [];
 try {
@@ -87,7 +87,7 @@ async function carregarProdutos() {
   }
 }
 
-// Menu hambúrguer
+ 
 const menuButton = document.querySelector('#menuButton');
 const menuItems = document.querySelector('#menuItems');
 if (menuButton && menuItems) {
@@ -98,7 +98,7 @@ if (menuButton && menuItems) {
   });
 }
 
-// Filtros - filter
+
 document.querySelectorAll('.filtro').forEach(btn => {
   btn.addEventListener('click', () => {
     document.querySelectorAll('.filtro').forEach(b => b.classList.remove('active'));
@@ -109,20 +109,20 @@ document.querySelectorAll('.filtro').forEach(btn => {
   });
 });
 
-// Fechar modal - pega o botão DENTRO do modal certo
+ 
 const modalEl = document.querySelector('#modal-produto');
 const closeBtn = document.querySelector('#modal-produto .close-modal');
 if (closeBtn && modalEl) {
   closeBtn.addEventListener('click', () => modalEl.close());
 }
-// Fecha o modal clicando fora dele
+
 if (modalEl) {
   modalEl.addEventListener('click', (e) => {
     if (e.target === modalEl) modalEl.close();
   });
 }
 
-// Rodapé
+
 const yearEl = document.querySelector('#year');
 if (yearEl) yearEl.textContent = new Date().getFullYear();
 const lastEl = document.querySelector('#lastModified');

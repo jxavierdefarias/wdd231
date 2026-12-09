@@ -92,3 +92,8 @@ footer{background:var(--azul);color:var(--branco);text-align:center;padding:20px
   footer{flex-direction:column;text-align:center;justify-content:center}
   .hero h1{font-size:1.6rem}
 }
+footer a,
+footer a:visited {
+  color: white !important;
+  text-decoration: underline;
+}

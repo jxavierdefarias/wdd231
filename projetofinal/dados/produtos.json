@@ -18,6 +18,6 @@
   {"id":17,"nome":"Cabide Hotel com Presilhas","categoria":"Hotel","preco":18.90,"material":"Plástico","imagem":"imagens/hotelpresilhas.webp","descricao":"Cabide hotel com presilhas emborrachadas para saias e calças."},
   {"id":18,"nome":"Cabide Terno Standard","categoria":"Terno","preco":5.95,"material":"Plástico","imagem":"imagens/cabideternostandard.webp","descricao":"Cabide Terno padrão próprio para alfaiatarias, podendo ser personalizado com logo do cliente."},
   {"id":19,"nome":"Cabide Terno com Gancho Cromado","categoria":"Terno","preco":8.50,"material":"Plástico","imagem":"imagens/cabide luxo.webp","descricao":"Cabide Terno com gancho metálico cromado, utilizado em lojas de alto padrão."},
-  {"id":20,"nome":"Cabide Silhueta Collant Preto","categoria":"Plástico","preco":6.50,"material":"Plástico","imagem":"imagens/silhuetapta.webp","descricao":"Ideal para moda Praia e Lingerie."},
+  {"id":20,"nome":"Cabide Silhueta Collant Preto","categoria":"Plástico","preco":6.50,"material":"Plástico","imagem":"imagens/siluetapt3.webp","descricao":"Ideal para moda Praia e Lingerie."},
   {"id":21,"nome":"Cabide de Infantil acrílico","categoria":"Infantil","preco":1.10,"material":"Plástico Ps cristal","imagem":"imagens/infantiltr.webp","descricao":"Leve e barato para atacado e magazines."}
 ]
