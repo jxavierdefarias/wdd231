@@ -28,7 +28,7 @@ function renderizar(lista) {
 
   if (totalEl) totalEl.textContent = `${lista.length} produtos encontrados`;
 
-  // Eventos nos botões
+  
   document.querySelectorAll('.ver-detalhes').forEach(btn => {
     btn.addEventListener('click', () => abrirModal(Number(btn.dataset.id)));
   });
@@ -71,14 +71,14 @@ async function carregarProdutos() {
   }
 }
 
-// Menu hambúrguer
+
 const menuButton = document.querySelector('#menuButton');
 const menuItems = document.querySelector('#menuItems');
 if (menuButton && menuItems) {
   menuButton.addEventListener('click', () => menuItems.classList.toggle('open'));
 }
 
-// Filtros - filter
+
 document.querySelectorAll('.filtro').forEach(btn => {
   btn.addEventListener('click', () => {
     document.querySelectorAll('.filtro').forEach(b => b.classList.remove('active'));
@@ -89,12 +89,12 @@ document.querySelectorAll('.filtro').forEach(btn => {
   });
 });
 
-// Fechar modal
+
 document.querySelector('.close-modal')?.addEventListener('click', () => {
   document.querySelector('#modal-produto').close();
 });
 
-// Rodapé
+
 const yearEl = document.querySelector('#year');
 if (yearEl) yearEl.textContent = new Date().getFullYear();
 const lastEl = document.querySelector('#lastModified');
