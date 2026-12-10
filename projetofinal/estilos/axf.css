@@ -107,3 +107,16 @@ footer a:visited {
     display: flex;
   }
 }
+.menu-btn {
+  display: none;
+  font-size: 28px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .menu-btn { display: block; }
+  #menu { display: none; flex-direction: column; width: 100%; }
+  #menu.show { display: flex; }
+}

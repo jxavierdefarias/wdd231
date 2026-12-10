@@ -26,23 +26,24 @@
 
 <body>
   <header>
-    <div class="logo">
-      <img src="imagens/logoaxf.webp" alt="Logo AXFstore" width="40" height="40">
-      <div>
-        <p class="logo-title">AXFstore</p>
-        <p>Fabricante de Cabides</p>
-      </div>
-  
-        <button class="menu-btn" onclick="toggleMenu()">☰</button>
+  <div class="logo">
+    <img src="imagens/logoaxf.webp" alt="Logo AXFstore" width="40" height="40">
+    <div>
+      <p class="logo-title">AXFstore</p>
+      <p>Fabricante de Cabides</p>
+    </div>
+  </div> 
 
-        <nav id="menuItems">
-           <a href="#">Home</a>
-           <a href="#">Catálogo</a>
-           <a href="#">Orçamento</a>
-       </nav>
-    
-    <span id="cartCount">🛒 Carrinho: <strong>0</strong></span>
-  </header>
+  <button class="menu-btn" id="btnMenu">☰</button>
+
+  <nav id="menu">
+    <a href="#">Home</a>
+    <a href="#">Catálogo</a>
+    <a href="#">Orçamento</a>
+  </nav>
+
+  <button id="btnCarrinho">🛒 Carrinho: <strong id="cartCountNum">0</strong></button>
+</header>
 
   <main>
     <section class="hero">

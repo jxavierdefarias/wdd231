@@ -102,3 +102,20 @@ if (lastEl) lastEl.textContent = document.lastModified;
 
 atualizarCarrinho();
 carregarProdutos();
+
+const btnMenu = document.getElementById('btnMenu');
+const menu = document.getElementById('menu');
+
+if (btnMenu) {
+  btnMenu.addEventListener('click', () => {
+    menu.classList.toggle('show');
+  });
+}
+
+
+const btnCarrinho = document.getElementById('btnCarrinho');
+if (btnCarrinho) {
+  btnCarrinho.addEventListener('click', () => {
+    alert('Carrinho clicado! Aqui vai abrir a lista depois.');
+  });
+}
