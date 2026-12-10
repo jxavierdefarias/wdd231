@@ -87,7 +87,6 @@ async function carregarProdutos() {
   }
 }
 
- 
 const menuButton = document.querySelector('#menuButton');
 const menuItems = document.querySelector('#menuItems');
 if (menuButton && menuItems) {
