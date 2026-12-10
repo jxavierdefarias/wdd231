@@ -129,3 +129,7 @@ if (lastEl) lastEl.textContent = document.lastModified;
 
 atualizarCarrinho();
 carregarProdutos();
+
+function toggleMenu() {
+  document.getElementById('menu').classList.toggle('show');
+}
