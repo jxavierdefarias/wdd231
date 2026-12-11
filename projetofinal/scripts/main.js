@@ -119,3 +119,9 @@ if (btnCarrinho) {
     alert('Carrinho clicado! Aqui vai abrir a lista depois.');
   });
 }
+
+document.querySelectorAll('#menu a').forEach(link => {
+  link.addEventListener('click', () => {
+    document.getElementById('menu').classList.remove('show');
+  });
+});
