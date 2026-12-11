@@ -1,35 +1,50 @@
 /* AXFstore - axf-grande.css - Telas grandes */
-@media (min-width: 700px){
-  #menuButton{display:none}
-
-  #menuItems{
-    display:flex;
-    position:static;
-    flex-direction:row;
-    align-items:center;
-    width:auto;
-    margin:0;
-    gap:1.25rem;
-    padding:0;
-    background:transparent;
+@media (min-width: 700px) {
+  .menu-btn {
+    display: none;
   }
 
-  #lista-produtos{
-    grid-template-columns:repeat(3, 1fr);
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
   }
 
-  .hero h1{
-    font-size:2.4rem;
+  #menu {
+    display: flex;
+    position: static;
+    flex-direction: row;
+    align-items: center;
+    width: auto;
+    margin: 0;
+    margin-left: auto;
+    gap: 1.25rem;
+    padding: 0;
+    background: transparent;
   }
 
-  .vantagens ul{
-    grid-template-columns:repeat(2, 1fr);
+  #menu a {
+    color: white;
+    text-decoration: none;
   }
 
-  footer{
-    display:flex;
-    justify-content:space-between;
-    align-items:flex-start;
-    text-align:left;
+  #lista-produtos {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .hero h1 {
+    font-size: 2.4rem;
+  }
+
+  .vantagens ul {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    text-align: left;
   }
 }

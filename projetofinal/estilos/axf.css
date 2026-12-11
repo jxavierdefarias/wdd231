@@ -108,7 +108,7 @@ footer a:visited {
   }
 }
 .menu-btn {
-  display: none;
+  display: block;
   font-size: 28px;
   background: none;
   border: none;
@@ -119,4 +119,22 @@ footer a:visited {
   .menu-btn { display: block; }
   #menu { display: none; flex-direction: column; width: 100%; }
   #menu.show { display: flex; }
+}
+#menu {
+  display: none;
+  flex-direction: column;
+  width: 100%;
+  gap: 10px;
+}
+
+#menu.show {
+  display: flex;
+}
+
+.menu-btn {
+  display: block;
+  font-size: 28px;
+  background: none;
+  border: none;
+  cursor: pointer;
 }
