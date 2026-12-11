@@ -26,22 +26,24 @@
 
 <body>
   <header>
-    <div class="logo">
-      <img src="imagens/logoaxf.webp" alt="Logo AXFstore" width="40" height="40">
-      <div>
-        <p class="logo-title">AXFstore</p>
-        <p>Fabricante de Cabides</p>
-      </div>
+  <div class="logo">
+    <img src="imagens/logoaxf.webp" alt="Logo AXFstore" width="40" height="40">
+    <div>
+      <p class="logo-title">AXFstore</p>
+      <p>Fabricante de Cabides</p>
     </div>
-    <button id="menuButton" aria-label="Abrir menu" aria-expanded="false" aria-controls="menuItems">☰</button>
-    <nav id="menuItems">
-      <a href="index.html">Home</a>
-      <a href="catalogo.html">Catálogo</a>
-      <a href="contato.html" class="active" aria-current="page">Orçamento</a>
-    </nav>
-    <span id="cartCount">🛒 Carrinho: <strong>0</strong></span>
-  </header>
+  </div>
 
+  <button class="menu-btn" id="btnMenu">☰</button>
+
+  <nav id="menu">
+    <a href="index.html">Home</a>
+    <a href="catalogo.html">Catálogo</a>
+    <a href="contato.html">Orçamento</a>
+  </nav>
+
+  <button id="btnCarrinho">🛒 Carrinho: <strong>0</strong></button>
+</header>
 <main>
   <h1>Peça seu Orçamento</h1>
   <form id="form-orcamento" method="get" action="agradecimento.html">
